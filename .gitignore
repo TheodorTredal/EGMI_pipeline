@@ -1,0 +1,31 @@
+# Store mikroskopibilder, utsnitt og genererte filer
+images/*
+output_data/*
+log/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# macOS og editor
+.DS_Store
+.vscode/
+.idea/
+
+images/*
+output_data/*
+log/*
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/
